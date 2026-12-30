@@ -1,39 +1,48 @@
-🚀 Kareem Abdel Fattah | SAP Production & Logistics Coordinator & Front-End Developer
-About Me
-I am an analytical professional with a unique dual expertise in SAP System Integration and Front-End Development. Currently, I serve as an SAP Production & Logistics Coordinator at Eastern Company S.A.E., where I optimize production workflows and manage complex material movements for high-speed manufacturing environments. I am passionate about bridging the gap between industrial efficiency and modern web experiences by building clean, responsive, and data-driven applications.
+# Hi, I'm Kareem Abdel Fattah
 
-🚀 Technical Toolbox 
-Front-End Development: HTML5, CSS3 (SASS/Bootstrap 5), JavaScript (ES6), and React.js.  SAP Modules: Expert in Production Planning (PP) and Materials Management (MM) integration.  Data Analysis: Building insightful dashboards with Power BI and advanced Excel (VLOOKUP, Pivot Tables).  Logistics & Inventory: Stock Reconciliation, Warehouse Management, and movement tracking (MIGO, MB51, MB52).  
+### Junior Front-End Developer | Cairo, Egypt
 
-💼 Professional Experience 
-SAP Production & Logistics Coordinator | Eastern Company S.A.E (2024 – Present):  
-Managing production lifecycles (MD11, CO11N, CO02) and capacity allocation for 17+ high-speed machines.  Overseeing complex inventory transactions and movement types (101, 261, 313) to ensure 100% stock integrity. 
-Production Specialist | Trans Business for Distribution:
-Controlled shop floor requirements and production targets across high-speed manufacturing lines.
-Data Analysis Specialist | Eastern Company S.A.E:
-Developing Power BI dashboards and tracking systems to identify production bottlenecks and drive efficiency.
+I build responsive, accessible web interfaces with HTML, CSS, JavaScript and React. I also have two years of hands-on experience with SAP production and logistics, so I'm comfortable working with real operational data and turning it into dashboards people can actually use.
 
-🎓 Education & Certifications
-Bachelor of Management Information Systems (MIS) | El Motatawera Academy (2022).  
+I'm open to junior front-end roles.
 
-Front-End Web Development Diploma | Route Academy (2021).
+## Tech Stack
 
-📊 Professional Highlights
-AP Production & Logistics:
-Managing production lifecycles (MD11, CO11N, CO02) and material master records in a large-scale manufacturing environment.
-Inventory & Logistics Excellence: 
-Maintaining 100% inventory integrity through precise SAP transactions (MIGO, MB51, MB52) and movement tracking.
-Data-Driven Insights:
-Developing Power BI dashboards and advanced Excel models to optimize production workflows and identify operational bottlenecks. 
-Web Development:
-Crafting responsive Single Page Applications (SPAs) using React.js and modern CSS frameworks with a focus on clean, scalable code. 
+**Languages:** HTML5, CSS3, JavaScript (ES6+)
 
-📫 Connect with Me
-Linkedin: https://www.linkedin.com/in/kareem-abdelfattah-sap 
-Email: imkareemabdelfattah@gmail.com
-WhatsApp: +201012456121
-WhatsApp: 01158820073
+**Frameworks and libraries:** Bootstrap 5, React
 
+**Tools:** Git, GitHub, VS Code, Chrome DevTools
 
-🎯 Looking for Opportunities
-I am an analytical professional seeking a Front-End Developer or SAP Specialist position where I can leverage my unique blend of technical expertise and industrial experience. I am passionate about using data-driven solutions and modern web technologies to solve complex problems and create impactful digital products. I am always open to discussing new opportunities or collaborating on innovative tech projects.
+**Data and reporting:** Power BI, Advanced Excel (Pivot Tables, VLOOKUP, SUMIF)
+
+## Currently Learning
+
+JavaScript (OOP and async), Tailwind CSS, React hooks and routing, TypeScript, Next.js.
+
+## Projects
+
+- [Portfolio](https://github.com/iamkareemabdelfattah/Portfolio) ([live](https://iamkareemabdelfattah.github.io/Portfolio/)): personal portfolio in HTML, CSS and JavaScript with dark and light mode.
+- [Portfolio (React)](https://github.com/iamkareemabdelfattah/Portfolio_React): the same portfolio rebuilt with React and Vite.
+- [E-commerce App](https://github.com/iamkareemabdelfattah/ecommerce_app_cart): React app with products, details, login and protected routes, connected to a REST API.
+- [Crud System](https://github.com/iamkareemabdelfattah/Crud_System): product manager with add, update, delete and search, saved in localStorage.
+- [Weather App](https://github.com/iamkareemabdelfattah/weather_app): three-day forecast using a weather API.
+
+## Experience
+
+**SAP Production and Logistics Coordinator**, Eastern Company S.A.E (Jun 2024 - Aug 2026)
+Managed SAP PP production orders across 17 cigarette makers, reconciled stock against SAP records, and built Power BI dashboards for efficiency, downtime and material consumption.
+
+**Production Specialist**, Trans Business for Distribution (Oct 2023 - Apr 2024)
+Controlled shop floor requirements and daily production targets.
+
+## Education
+
+- B.Sc. in Management Information Systems, Advanced Academy (2022)
+- Front-End Web Development Diploma, Route IT Training Center (2021)
+
+## Contact
+
+- LinkedIn: [kareem-abdelfattah-sap](https://www.linkedin.com/in/kareem-abdelfattah-sap/)
+- Email: imkareemabdelfattah@gmail.com
+- Portfolio: [iamkareemabdelfattah.github.io/Portfolio](https://iamkareemabdelfattah.github.io/Portfolio/)
